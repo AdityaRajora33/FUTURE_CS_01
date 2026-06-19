@@ -141,12 +141,7 @@ The complete assessment report includes:
 - **Future Interns** for providing this valuable learning opportunity
 - **HackThisSite.org** for maintaining a platform that allows ethical security testing
 
-## 📧 Contact
 
-**Aditya Rajora**
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email]
-- GitHub: [Your GitHub Profile]
 
 ## ⚖️ Legal Disclaimer
 
